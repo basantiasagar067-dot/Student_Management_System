@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar Navigation -->
+  <aside>
+    <h2>EduAdmin</h2>
+    <nav>
+      <ul>
+        <li><a href="#" class="active">Dashboard</a></li>
+        <li><a href="#">Students</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Settings</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Workspace -->
+  <main>
+    <header>
+      <h1>Student Directory</h1>
+    </header>
+
+    <!-- Student Registration Form -->
+    <section class="card">
+      <h3>Add New Student</h3>
+      <form id="student-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="student-id">Student ID</label>
+            <input type="text" id="student-id" placeholder="e.g. ST101" required>
+          </div>
+          <div class="form-group">
+            <label for="student-name">Full Name</label>
+            <input type="text" id="student-name" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="student-age">Age</label>
+            <input type="number" id="student-age" placeholder="20" required min="16" max="100">
+          </div>
+          <div class="form-group">
+            <label for="student-course">Course</label>
+            <select id="student-course" required>
+              <option value="">Select Course</option>
+              <option value="Computer Science">Computer Science</option>
+              <option value="Information Technology">Information Technology</option>
+              <option value="Data Science">Data Science</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn" style="margin-top: 1rem;">Add Student</button>
+      </form>
+    </section>
+
+    <!-- Enrolled Students Table -->
+    <section class="card">
+      <h3>Enrolled Students</h3>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Age</th>
+              <th>Course</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="student-list">
+            <!-- Dynamic rows are rendered here via script.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
